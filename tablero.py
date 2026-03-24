@@ -1,4 +1,5 @@
 from casilla import *
+from nave import Nave
 class Tablero:
     def __init__(self, tamanho=10):
 

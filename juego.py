@@ -5,10 +5,10 @@ class Juego:
         self.tablero = Tablero()
         #Todos lanzara ataque envian los disparos a las cordenadas indicadas en la tabla, del documento tablero
         self.lanzar_ataque(1, 0)
-        self.lanzar_ataque(1, 0)
         self.lanzar_ataque(1, 1)
         self.lanzar_ataque(1, 2)
-        self.lanzar_ataque(1, 1)
+        self.lanzar_ataque(1, 3)
+        self.lanzar_ataque(1, 4)
         self.lanzar_ataque(1, 4)
 
 
