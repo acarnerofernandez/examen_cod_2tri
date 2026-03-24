@@ -26,4 +26,4 @@ Ataque para hundir
 
     Ataque a 1,4
     pipi hundido
-Hundido
+    Hundido

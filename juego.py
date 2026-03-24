@@ -22,7 +22,8 @@ class Juego:
             print("Hundido")
 
     def lanzar_ataque(self, x, y):
-        #Enviamos el ataque a las cordenadas, recibiremos 3 posibilidades 0 1 o 2 indicando el estado del barco y de la casilla
+        #Enviamos el ataque a las cordenadas,
+        # recibiremos 3 posibilidades 0 1 o 2 indicando el estado del barco y de la casilla
         print(f"Ataque a {x},{y}")
         casilla = self.tablero.casillero[x][y]
 
