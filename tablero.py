@@ -22,7 +22,8 @@ class Tablero:
         sub4 = Nave("U-534", "submarino", 1)
 
 
-        # Esto es la tabla que derfine como estaran dispuestos los barcos y el agua, actualmente es de 10x10 pero es modular por lo que podria ser de mas o de menos
+        # Esto es la tabla que derfine como estaran dispuestos los barcos y el agua,
+    # actualmente es de 10x10 pero es modular por lo que podria ser de mas o de menos
         self.casillero = [
 
             [Casilla('agua'), Casilla('agua'), Casilla('agua'), Casilla('agua'), Casilla('agua'),Casilla('agua'), Casilla('agua'), Casilla('agua'), Casilla('agua'), Casilla('agua')],
